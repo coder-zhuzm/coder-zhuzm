@@ -1,28 +1,31 @@
-# Hi, I'm zhuzm
+![zhuzm · Code / Audio / Automation](https://capsule-render.vercel.app/api?type=waving&height=170&color=0:fa742b,100:ed4127&text=zhuzm&fontColor=ffffff&fontSize=54&fontAlignY=27&desc=CODE%20%2F%20AUDIO%20%2F%20AUTOMATION&descAlignY=50&descSize=15)
 
-软件开发者，使用 React 与 Java / Spring，喜欢 Vibe Coding。<br>
-在杭州，围绕实际需求构建 Web 应用、效率工具与自动化流程。
+## 你好，我是余音
 
-## 技术栈
+在杭州做全栈开发。平时写 React 和 Java，录完歌也会给自己写工具。
 
-**Web**
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 
-![Web 技术栈：TypeScript、React、Next.js](./assets/tech-stack/web.svg)
+## 精选项目
 
-TypeScript · React · Next.js
+| 项目 | 用它做什么 |
+| --- | --- |
+| [VoxGleam](https://github.com/coder-zhuzm/VoxGleam) | 把同一段人声调到相近响度，盲听原声和处理版 |
+| [ZaiHub](https://github.com/coder-zhuzm/ZaiHub) | 把同一个问题发给多个模型，并排看回答 |
+| [rn-rpa-app](https://github.com/coder-zhuzm/rn-rpa-app) | 用 JavaScript 在安卓上自动点击、滑动和输入 |
+| [YiTab](https://github.com/coder-zhuzm/YiTab) | 整理 Chrome 标签页和书签 |
 
-**服务端**
+## GitHub 统计 &nbsp; ![主页访问量](https://komarev.com/ghpvc/?username=coder-zhuzm&label=Profile%20views&color=0969da&style=flat)
 
-![服务端技术栈：Java、Spring Boot、Node.js、NestJS、Prisma](./assets/tech-stack/server.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=coder-zhuzm&amp;theme=github_dark">
+  <img alt="按仓库统计的语言分布" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=coder-zhuzm&amp;theme=github">
+</picture> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=coder-zhuzm&amp;theme=github_dark">
+  <img alt="按提交统计的语言分布" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=coder-zhuzm&amp;theme=github">
+</picture>
 
-Java · Spring Boot · Node.js · NestJS · Prisma
-
-**工程工具**
-
-![工程工具：Git、Docker、pnpm](./assets/tech-stack/tools.svg)
-
-Git · Docker · pnpm
-
-## 保持联系
-
-[Email](mailto:zhuzm0119@gmail.com) · [X / @coder_zhuzm](https://x.com/coder_zhuzm)
+[X · @coder_zhuzm](https://x.com/coder_zhuzm) · [Email](mailto:zhuzm0119@gmail.com)
