@@ -2,7 +2,7 @@
 
 ## 你好，我是余音
 
-在杭州做全栈开发。平时写 React 和 Java，对AI翻唱音乐也感兴趣。
+在杭州做全栈开发。平时用 React 和 Java开发IM、RPA，对AI翻唱音乐也感兴趣。
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
