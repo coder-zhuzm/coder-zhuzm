@@ -19,7 +19,7 @@
 | [VoxGleam Link](https://github.com/coder-zhuzm/VoxGleam-Link) | 发个链接，邀请朋友在浏览器里实时听你调音 |
 | [VCA-Studio](https://github.com/coder-zhuzm/VCA-Studio) | 在本地做 AI 翻唱，单独精修某一句，随时切换前后版本试听 |
 | [rn-rpa-app](https://github.com/coder-zhuzm/rn-rpa-app) | 用 JavaScript 自动完成 Android 上的点击、滑动和输入 |
-| [ZaiHub](https://github.com/coder-zhuzm/ZaiHub) | 同一个问题，最多让三个 AI 模型同时回答，放在一起对比 |
+| [YiTab · 一签](https://github.com/coder-zhuzm/YiTab) | 集中管理 Chrome 标签页和书签，快速打开常用工作台 |
 
 ## GitHub 统计 &nbsp; ![主页访问量](https://komarev.com/ghpvc/?username=coder-zhuzm&label=Profile%20views&color=0969da&style=flat)
 
