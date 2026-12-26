@@ -13,7 +13,6 @@
 
 | 项目 | 用途 |
 | --- | --- |
-| [VoxGleam · 声熠](https://github.com/coder-zhuzm/VoxGleam) | 对齐响度，盲听同一段人声的不同版本，选完再看用了哪些处理 |
 | [VoxGleam Link](https://github.com/coder-zhuzm/VoxGleam-Link) | 发个链接，邀请朋友在浏览器里实时听你调音 |
 | [VCA-Studio](https://github.com/coder-zhuzm/VCA-Studio) | 在本地做 AI 翻唱，单独精修某一句，随时切换前后版本试听 |
 | [rn-rpa-app](https://github.com/coder-zhuzm/rn-rpa-app) | 用 JavaScript 自动完成 Android 上的点击、滑动和输入 |
