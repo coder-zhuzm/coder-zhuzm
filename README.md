@@ -2,9 +2,7 @@
 
 ## 你好，我是余音 👋
 
-杭州的全栈开发者，从前端一路写到后端。平时用 React 和 Java 做即时通讯和 Android 自动化。
-
-写代码之外，我喜欢折腾人声和 AI 翻唱。最近做的几个工具，都源于自己反复遇到的问题。比如，调完一段人声，怎么判断它是真的更好听了，还是音量大了点？
+白天写代码，晚上折腾音乐，偶尔把两者做成开源项目。
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
