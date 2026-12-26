@@ -1,22 +1,25 @@
 ![zhuzm · Code / Audio / Automation](https://capsule-render.vercel.app/api?type=waving&height=170&color=0:fa742b,100:ed4127&text=zhuzm&fontColor=ffffff&fontSize=54&fontAlignY=27&desc=CODE%20%2F%20AUDIO%20%2F%20AUTOMATION&descAlignY=50&descSize=15)
 
-## 你好，我是余音
+## 你好，我是余音 👋
 
-在杭州做全栈开发。平时用 React 和 Java开发IM、RPA，对AI翻唱音乐也感兴趣。
+杭州的全栈开发者，从前端一路写到后端。平时用 React 和 Java 做即时通讯和 Android 自动化。
+
+写代码之外，我喜欢折腾人声和 AI 翻唱。最近做的几个工具，都源于自己反复遇到的问题。比如，调完一段人声，怎么判断它是真的更好听了，还是音量大了点？
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 
-## 精选项目
+## 我做的工具
 
-| 项目 | 用它做什么 |
+| 项目 | 用途 |
 | --- | --- |
-| [VoxGleam](https://github.com/coder-zhuzm/VoxGleam) | 把同一段人声调到相近响度，盲听原声和处理版 |
-| [ZaiHub](https://github.com/coder-zhuzm/ZaiHub) | 把同一个问题发给多个模型，并排看回答 |
-| [rn-rpa-app](https://github.com/coder-zhuzm/rn-rpa-app) | 用 JavaScript 在安卓上自动点击、滑动和输入 |
-| [YiTab](https://github.com/coder-zhuzm/YiTab) | 整理 Chrome 标签页和书签 |
+| [VoxGleam · 声熠](https://github.com/coder-zhuzm/VoxGleam) | 对齐响度，盲听同一段人声的不同版本，选完再看用了哪些处理 |
+| [VoxGleam Link](https://github.com/coder-zhuzm/VoxGleam-Link) | 发个链接，邀请朋友在浏览器里实时听你调音 |
+| [VCA-Studio](https://github.com/coder-zhuzm/VCA-Studio) | 在本地做 AI 翻唱，单独精修某一句，随时切换前后版本试听 |
+| [rn-rpa-app](https://github.com/coder-zhuzm/rn-rpa-app) | 用 JavaScript 自动完成 Android 上的点击、滑动和输入 |
+| [ZaiHub](https://github.com/coder-zhuzm/ZaiHub) | 同一个问题，最多让三个 AI 模型同时回答，放在一起对比 |
 
 ## GitHub 统计 &nbsp; ![主页访问量](https://komarev.com/ghpvc/?username=coder-zhuzm&label=Profile%20views&color=0969da&style=flat)
 
